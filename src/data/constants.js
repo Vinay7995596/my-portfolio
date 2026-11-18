@@ -1,22 +1,34 @@
-import scanfii from '../images/Scanfiicompany.png';
 import warranty from '../images/WarrantyProject.png';
 import whatsapp from '../images/Whatsapp.jpeg';
 import todo from '../images/Todolist.png';
 import food from '../images/Foodmunch.jpeg';
 import nxtwatch from '../images/Nxtwatch.jpeg';
+import stackly from '../images/logo-dark.webp';
+import dyrect from '../images/dyrect-logo.png';
+import grinfotech from '../images/gr infotech.webp';
+import nodejs from '../images/Nodejs.png'
+import expressjs from '../images/expressjs.png'
+import mongodb from '../images/mangoDb.jpg'
+import css from '../images/css image.png'
+import javascript from '../images/javascript.jpg'
+import postgresql from '../images/postgres-logo.png'
+import restapi from '../images/restAPI.jpg'
+import jwt from '../images/jwt.png'
+import postman from '../images/postman-logo.png'
 
 export const Bio = {
-  name: "Ragi Chettu Vinay",
+  name: "Vinay Ragichettu",
   roles: [
-    "Frontend Developer",
-    "Programmer",
+    "Full Stack Developer",
+    "Frontend Developer"
+    
   ],
   description:
     "I am a motivated and versatile individual, always eager to take on new challenges. With a passion for learning I am dedicated to delivering high-quality results. With a positive attitude and a growth mindset, I am ready to make a meaningful contribution and achieve great things.",
   github: "https://github.com/Vinay7995596",
   resume:
-    "https://drive.google.com/file/d/1RAry1XFqafSAAUtobmoCLr6b071_ytSJ/view?usp=sharing",
-  linkedin: "https://www.linkedin.com/in/ragi-chettu-vinay-3b062b244/",
+    "https://drive.google.com/file/d/1biwzJHo21NxolNZdMpwAlVbDo190WBYL/view?usp=sharing",
+  linkedin: "www.linkedin.com/in/vinay-ragichattu-0b96a73ab",
 };
 
 export const skills = [
@@ -40,13 +52,11 @@ export const skills = [
       },
       {
         name: "CSS",
-        image:
-          "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/1452px-CSS3_logo_and_wordmark.svg.png",
+        image: css,
       },
       {
         name: "JavaScript",
-        image:
-          "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/800px-JavaScript-logo.png",
+        image: javascript,
       },
       {
         name: "Bootstrap",
@@ -56,17 +66,91 @@ export const skills = [
 
     ],
   },
-  
+
+  {
+  title: "Backend",
+  skills: [
+    {
+      name: "Node.js",
+      image: nodejs,
+    },
+    {
+      name: "Express.js",
+      image: expressjs,
+    },
+    {
+      name: "MongoDB",
+      image: mongodb,
+    },
+    {
+      name: "PostgreSQL",
+      image: postgresql,
+    },
+    {
+      name: "REST APIs",
+      image: restapi,
+    },
+    {
+      name: "JWT",
+      image: jwt,
+    },
+    {
+      name: "Postman",
+      image: postman,
+    },
+  ],
+},
 
 ];
 
 export const experiences = [
+{
+  id: 0,
+  img: stackly,
+  role: "Full Stack Developer",
+  company: "Stackly",
+  date: "February 2026 - Present",
+  desc: "Developing and maintaining responsive, scalable web applications using React.js, TypeScript, Node.js, and Express.js. Building reusable UI components, integrating RESTful APIs, and implementing application features with efficient state management using React Query, Context API, and Redux. Working on backend API development, database operations, authentication, and data handling. Collaborating with cross-functional teams to troubleshoot issues, optimize application performance, and deliver maintainable, user-friendly solutions.",
+  skills: [
+    "JavaScript",
+    "TypeScript",
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "REST APIs",
+    "MongoDB",
+    "React Query",
+    "Redux",
+    "HTML5",
+    "CSS3",
+    "Chakra UI",
+  ],
+},
+
   {
-    id: 0,
-    img: scanfii,
+    id: 1,
+    img: dyrect,
     role: "Frontend Developer",
-    company: "SCANFII SOFTWARE TECHNOLOGIES",
-    date: "January 2023 - present",
+    company: "Dyrect",
+    date: "June 2024 - November 2024",
+    desc: "As a Frontend Developer, I build responsive and high-performance web applications using React.js, TypeScript, and Chakra UI. I focus on developing reusable, accessible UI components aligned with modern UX standards. Collaborated with cross-functional teams to optimize performance and maintain scalable codebases. Proficient in JavaScript (ES6+), React Query, Context API, and state management best practices. Committed to delivering clean, maintainable code and enhancing user experience across all devices.",
+    skills: [
+      "JavaScript",
+      "TypeScript",
+      "React Js",
+      "Chakra UI",
+      "HTML",
+      "CSS",
+      "Redux",
+    ],
+  },
+
+  {
+    id: 2,
+    img: grinfotech,
+    role: "Software Engineer",
+    company: "GR Infotech",
+    date: "April 2023 - july 2023",
     desc: "As a Frontend Developer, I build responsive and high-performance web applications using React.js, TypeScript, and Chakra UI. I focus on developing reusable, accessible UI components aligned with modern UX standards. Collaborated with cross-functional teams to optimize performance and maintain scalable codebases. Proficient in JavaScript (ES6+), React Query, Context API, and state management best practices. Committed to delivering clean, maintainable code and enhancing user experience across all devices.",
     skills: [
       "JavaScript",
