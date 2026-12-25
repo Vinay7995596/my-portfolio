@@ -3,9 +3,9 @@ import whatsapp from '../images/Whatsapp.jpeg';
 import todo from '../images/Todolist.png';
 import food from '../images/Foodmunch.jpeg';
 import nxtwatch from '../images/Nxtwatch.jpeg';
-import stackly from '../images/logo-dark.webp';
+import stackly from '../images/litehires.png';
 import dyrect from '../images/dyrect-logo.png';
-import grinfotech from '../images/gr infotech.webp';
+// import grinfotech from '../images/gr infotech.webp';
 import nodejs from '../images/Nodejs.png'
 import expressjs from '../images/expressjs.png'
 import mongodb from '../images/mangoDb.jpg'
@@ -20,14 +20,15 @@ export const Bio = {
   name: "Vinay Ragichettu",
   roles: [
     "Full Stack Developer",
-    "Frontend Developer"
+    "Frontend Developer",
+    "Backend Developer"
     
   ],
   description:
     "I am a motivated and versatile individual, always eager to take on new challenges. With a passion for learning I am dedicated to delivering high-quality results. With a positive attitude and a growth mindset, I am ready to make a meaningful contribution and achieve great things.",
   github: "https://github.com/Vinay7995596",
   resume:
-    "https://drive.google.com/file/d/1biwzJHo21NxolNZdMpwAlVbDo190WBYL/view?usp=sharing",
+    "https://drive.google.com/file/d/1g4RvngSw2qjuB6745tkdt9BofyNGPLTv/view?usp=sharing",
   linkedin: "www.linkedin.com/in/vinay-ragichattu-0b96a73ab",
 };
 
@@ -108,8 +109,8 @@ export const experiences = [
   id: 0,
   img: stackly,
   role: "Full Stack Developer",
-  company: "Stackly",
-  date: "February 2026 - Present",
+  company: "Litehires",
+  date: "January 2025 - Present",
   desc: "Developing and maintaining responsive, scalable web applications using React.js, TypeScript, Node.js, and Express.js. Building reusable UI components, integrating RESTful APIs, and implementing application features with efficient state management using React Query, Context API, and Redux. Working on backend API development, database operations, authentication, and data handling. Collaborating with cross-functional teams to troubleshoot issues, optimize application performance, and deliver maintainable, user-friendly solutions.",
   skills: [
     "JavaScript",
@@ -145,23 +146,23 @@ export const experiences = [
     ],
   },
 
-  {
-    id: 2,
-    img: grinfotech,
-    role: "Software Engineer",
-    company: "GR Infotech",
-    date: "April 2023 - july 2023",
-    desc: "As a Frontend Developer, I build responsive and high-performance web applications using React.js, TypeScript, and Chakra UI. I focus on developing reusable, accessible UI components aligned with modern UX standards. Collaborated with cross-functional teams to optimize performance and maintain scalable codebases. Proficient in JavaScript (ES6+), React Query, Context API, and state management best practices. Committed to delivering clean, maintainable code and enhancing user experience across all devices.",
-    skills: [
-      "JavaScript",
-      "TypeScript",
-      "React Js",
-      "Chakra UI",
-      "HTML",
-      "CSS",
-      "Redux",
-    ],
-  },
+  // {
+  //   id: 2,
+  //   img: grinfotech,
+  //   role: "Software Engineer",
+  //   company: "GR Infotech",
+  //   date: "April 2023 - july 2023",
+  //   desc: "As a Frontend Developer, I build responsive and high-performance web applications using React.js, TypeScript, and Chakra UI. I focus on developing reusable, accessible UI components aligned with modern UX standards. Collaborated with cross-functional teams to optimize performance and maintain scalable codebases. Proficient in JavaScript (ES6+), React Query, Context API, and state management best practices. Committed to delivering clean, maintainable code and enhancing user experience across all devices.",
+  //   skills: [
+  //     "JavaScript",
+  //     "TypeScript",
+  //     "React Js",
+  //     "Chakra UI",
+  //     "HTML",
+  //     "CSS",
+  //     "Redux",
+  //   ],
+  // },
 
 ];
 
